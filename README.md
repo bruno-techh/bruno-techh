@@ -75,16 +75,20 @@ Tenho interesse em criar soluções que automatizem processos, integrem diferent
 ## 📊 Estatísticas
 
 <div align="center">
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=bruno-techh&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br"/>
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bruno-techh&layout=compact&theme=github_dark&hide_border=true&locale=pt-br"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bruno-techh&theme=github_dark" height="170" alt="Estatísticas do GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bruno-techh&theme=github_dark" height="170" alt="Linguagens mais usadas" />
 </div>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bruno-techh&theme=github_dark" alt="Resumo do perfil GitHub" />
+</p>
 
 ---
 
 ## 🔥 Contribuições
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=bruno-techh&theme=github-dark-blue&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=bruno-techh&theme=github-dark-blue&hide_border=true" alt="Sequência de contribuições" />
 </p>
 
 ---
