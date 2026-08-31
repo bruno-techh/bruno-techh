@@ -1,4 +1,4 @@
-<h1 align="center">Olá! 👋 Eu sou Bruno Gonçalves</h1>
+<h1 align="center">Olá! 👋 Me chamo Bruno Gonçalves</h1>
 
 <h3 align="center">
 Desenvolvedor • Automação • Bots • React • Cibersegurança
