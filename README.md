@@ -70,21 +70,6 @@ Tenho interesse em criar soluções que automatizem processos, integrem diferent
 ☁️ Backend e Banco de Dados
 ```
 
----
-
-## 📊 Estatísticas
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bruno-techh&theme=github_dark" height="170" alt="Estatísticas do GitHub" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bruno-techh&theme=github_dark" height="170" alt="Linguagens mais usadas" />
-</div>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bruno-techh&theme=github_dark" alt="Resumo do perfil GitHub" />
-</p>
-
----
-
 ## 🔥 Contribuições
 
 <p align="center">
